@@ -4,7 +4,7 @@ A modern territory-capture arcade game built with Gemini (Google), inspired by W
 
 All WebGL 2 shaders, procedural crystal artworks, dual-scale HDR bloom, and Web Audio synthesizer sounds run locally in the browser with zero external libraries, images, fonts, or audio files.
 
-**[Play it in your browser](https://iago-swi.github.io/styx/Gemini/)** · [Release notes (CHANGELOG.md)](CHANGELOG.md)
+**[Play it in your browser](https://iago-swi.github.io/styx/gemini/)** · [Release notes (CHANGELOG.md)](CHANGELOG.md)
 
 The current version number is shown at the bottom of the title screen (declared in `index.html` as `<meta name="version">`).
 
@@ -12,7 +12,7 @@ The current version number is shown at the bottom of the title screen (declared 
 
 ## Run it
 
-Play online with the link above, or download the `Gemini/` folder and open `index.html` directly in Chrome, Edge, or Firefox. Because scripts load via classic deferred tags under a shared `window.STYX` namespace, the game works identically over `file://` (double-click) or any static HTTP server with no installation or build step.
+Play online with the link above, or download the `gemini/` folder and open `index.html` directly in Chrome, Edge, or Firefox. Because scripts load via classic deferred tags under a shared `window.STYX` namespace, the game works identically over `file://` (double-click) or any static HTTP server with no installation or build step.
 
 ## How to play
 
@@ -48,7 +48,7 @@ Move along the glowing safe border and press into the dark void to start carving
 | Storage | Browser `localStorage` for the top 10 device runs, saved initials, legacy best-score key, and selected tab; optional shared leaderboard via a dedicated Cloudflare Worker + D1 SQLite database in `scores-worker/`. |
 
 ```text
-Gemini/
+gemini/
 |-- index.html          # Semantic arcade HUD, overlays, high-score views, and layered canvases
 |-- styles.css          # Frosted-glass neon UI, scoreboard layout, and responsive 16:10 framing
 |-- screenshot.jpg      # 800x500 gameplay preview

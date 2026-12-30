@@ -1,6 +1,6 @@
 # Instructions for AI assistants
 
-This repository holds three versions of one game, each built by a different assistant: `Claude/`, `ChatGPT/` and `Gemini/`. Other assistants work here at the same time.
+This repository holds three versions of one game, each built by a different assistant: `claude/`, `chatgpt/` and `gemini/`. Other assistants work here at the same time.
 
 - Never commit or push directly on `main`. Every change goes through a branch and a pull request, merged with a merge commit, exactly as [VERSIONING.md](VERSIONING.md) describes. Bring `main` up to date before you create the branch.
 - Commit with a plain message and no attribution lines (no `Co-Authored-By`, no "Generated with").

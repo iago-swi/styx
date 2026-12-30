@@ -6,29 +6,29 @@ A modern territory-capture arcade game inspired by Styx and Qix, built in three 
 
 | Version | Play | Source and controls |
 | --- | --- | --- |
-| Claude · Vitrail | [Play](https://iago-swi.github.io/styx/Claude/) | [Claude/](Claude/) |
-| ChatGPT · Vector Arcade | [Play](https://iago-swi.github.io/styx/ChatGPT/) | [ChatGPT/](ChatGPT/) |
-| Gemini · Neon Abyss | [Play](https://iago-swi.github.io/styx/Gemini/) | [Gemini/](Gemini/) |
+| Claude · Vitrail | [Play](https://iago-swi.github.io/styx/claude/) | [claude/](claude/) |
+| ChatGPT · Vector Arcade | [Play](https://iago-swi.github.io/styx/chatgpt/) | [chatgpt/](chatgpt/) |
+| Gemini · Neon Abyss | [Play](https://iago-swi.github.io/styx/gemini/) | [gemini/](gemini/) |
 
 To play offline, download or clone this repository and open `index.html` in your browser. It is a landing page that links to all versions. Each version is self-contained in its own folder, with its own README.
 
 ## Claude version
 
-In **Vitrail**, you are a diamond glass-cutter. Cut across the dark and seal a region before the drifting Wisp touches your open line, and it lights up as a pane of stained glass. Light 75% of a window to finish it, and see how many windows your three diamonds last. Finished games can enter the high-score list on the device and the one shared between players. [Play Vitrail](https://iago-swi.github.io/styx/Claude/) · [Controls and technical notes](Claude/README.md)
+In **Vitrail**, you are a diamond glass-cutter. Cut across the dark and seal a region before the drifting Wisp touches your open line, and it lights up as a pane of stained glass. Light 75% of a window to finish it, and see how many windows your three diamonds last. Finished games can enter the high-score list on the device and the one shared between players. [Play Vitrail](https://iago-swi.github.io/styx/claude/) · [Controls and technical notes](claude/README.md)
 
-![Vitrail gameplay: sealed panes of stained glass around a dark area where the Wisp drifts](Claude/screenshot.jpg)
+![Vitrail gameplay: sealed panes of stained glass around a dark area where the Wisp drifts](claude/screenshot.jpg)
 
 ## ChatGPT version
 
-In **Vector Arcade**, steer a white diamond across a nebula and close your trail before the pink Styx reaches it. The side cut off from the Styx becomes yours. Claim 80% to advance, then see how far your three lives take you. Finished runs can earn a place on the device or shared high-score board. [Play Vector Arcade](https://iago-swi.github.io/styx/ChatGPT/) · [Controls and technical notes](ChatGPT/README.md)
+In **Vector Arcade**, steer a white diamond across a nebula and close your trail before the pink Styx reaches it. The side cut off from the Styx becomes yours. Claim 80% to advance, then see how far your three lives take you. Finished runs can earn a place on the device or shared high-score board. [Play Vector Arcade](https://iago-swi.github.io/styx/chatgpt/) · [Controls and technical notes](chatgpt/README.md)
 
-![Vector Arcade gameplay: a cut in progress on a teal-bordered field, with the pink Styx swirling over a nebula and a score panel on the right](ChatGPT/screenshot.jpg)
+![Vector Arcade gameplay: a cut in progress on a teal-bordered field, with the pink Styx swirling over a nebula and a score panel on the right](chatgpt/screenshot.jpg)
 
 ## Gemini version
 
-In **Neon Abyss**, carve in 8 directions across a gravitationally warped nebula and seal regions to crystallize five procedural stained-glass realms under WebGL 2 HDR bloom. Time closures to the cycling ×1 / ×5 / ×10 multiplier, crush border caterpillars, and claim 80% to advance. Finished runs can enter the high-score list on the device and the shared board between players. [Play Neon Abyss](https://iago-swi.github.io/styx/Gemini/) · [Controls and technical notes](Gemini/README.md)
+In **Neon Abyss**, carve in 8 directions across a gravitationally warped nebula and seal regions to crystallize five procedural stained-glass realms under WebGL 2 HDR bloom. Time closures to the cycling ×1 / ×5 / ×10 multiplier, crush border caterpillars, and claim 80% to advance. Finished runs can enter the high-score list on the device and the shared board between players. [Play Neon Abyss](https://iago-swi.github.io/styx/gemini/) · [Controls and technical notes](gemini/README.md)
 
-![Neon Abyss gameplay: cyan, magenta, and solar gold hexagonal crystal panels framing a warped nebula grid where the iridescent Styx swirls near an active carving tether](Gemini/screenshot.jpg)
+![Neon Abyss gameplay: cyan, magenta, and solar gold hexagonal crystal panels framing a warped nebula grid where the iridescent Styx swirls near an active carving tether](gemini/screenshot.jpg)
 
 ## Game history
 
@@ -44,9 +44,9 @@ Each game has its own version number. Every change a player can notice is record
 
 | Game | Changelog | Tags |
 | --- | --- | --- |
-| Vitrail | [Claude/CHANGELOG.md](Claude/CHANGELOG.md) | `claude-vX.Y.Z` |
-| Vector Arcade | [ChatGPT/CHANGELOG.md](ChatGPT/CHANGELOG.md) | `chatgpt-vX.Y.Z` |
-| Neon Abyss | [Gemini/CHANGELOG.md](Gemini/CHANGELOG.md) | `gemini-vX.Y.Z` |
+| Vitrail | [claude/CHANGELOG.md](claude/CHANGELOG.md) | `claude-vX.Y.Z` |
+| Vector Arcade | [chatgpt/CHANGELOG.md](chatgpt/CHANGELOG.md) | `chatgpt-vX.Y.Z` |
+| Neon Abyss | [gemini/CHANGELOG.md](gemini/CHANGELOG.md) | `gemini-vX.Y.Z` |
 
 [VERSIONING.md](VERSIONING.md) explains how a version is numbered and published.
 
@@ -54,9 +54,9 @@ Each game has its own version number. Every change a player can notice is record
 
 ```text
 styx/
-|-- Claude/       # version built with Claude
-|-- ChatGPT/      # version built with ChatGPT
-|-- Gemini/       # version built with Gemini
+|-- claude/       # version built with Claude
+|-- chatgpt/      # version built with ChatGPT
+|-- gemini/       # version built with Gemini
 |-- .github/      # workflow that publishes a release when a version tag is pushed
 |-- index.html    # shared landing page
 |-- README.md

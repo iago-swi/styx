@@ -2,13 +2,13 @@
 
 One long cut can win most of a sector, but the entire line is vulnerable until you reach cyan ground. Watch the pink ribbon as you steer. Even when its center passes clear, a twisting tip can catch your trail. Gold crawlers patrol the boundary and can reach the spot where you left it.
 
-**[Play Vector Arcade](https://iago-swi.github.io/styx/ChatGPT/)** · [High scores](#high-scores) · [Technical notes](#technical-notes)
+**[Play Vector Arcade](https://iago-swi.github.io/styx/chatgpt/)** · [High scores](#high-scores) · [Technical notes](#technical-notes)
 
 The start screen shows the version below the Vector Arcade name. See the [changelog](CHANGELOG.md) for what changed in each release.
 
 ![Vector Arcade gameplay: a cut in progress on a teal-bordered field, with the pink Styx swirling over a nebula and a score panel on the right](screenshot.jpg)
 
-For offline play, download the repository and open `ChatGPT/index.html` in a browser. The game, sound, artwork, and device rankings work locally. The shared leaderboard uses an internet connection.
+For offline play, download the repository and open `chatgpt/index.html` in a browser. The game, sound, artwork, and device rankings work locally. The shared leaderboard uses an internet connection.
 
 ## How to play
 

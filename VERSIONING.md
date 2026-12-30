@@ -4,9 +4,9 @@ Each game in this repository has its own version number, its own changelog and i
 
 | Game | Folder | Changelog | Tags |
 | --- | --- | --- | --- |
-| Vitrail | `Claude/` | [Claude/CHANGELOG.md](Claude/CHANGELOG.md) | `claude-vX.Y.Z` |
-| Vector Arcade | `ChatGPT/` | [ChatGPT/CHANGELOG.md](ChatGPT/CHANGELOG.md) | `chatgpt-vX.Y.Z` |
-| Neon Abyss | `Gemini/` | [Gemini/CHANGELOG.md](Gemini/CHANGELOG.md) | `gemini-vX.Y.Z` |
+| Vitrail | `claude/` | [claude/CHANGELOG.md](claude/CHANGELOG.md) | `claude-vX.Y.Z` |
+| Vector Arcade | `chatgpt/` | [chatgpt/CHANGELOG.md](chatgpt/CHANGELOG.md) | `chatgpt-vX.Y.Z` |
+| Neon Abyss | `gemini/` | [gemini/CHANGELOG.md](gemini/CHANGELOG.md) | `gemini-vX.Y.Z` |
 
 Published releases: <https://github.com/iago-swi/styx/releases>
 
